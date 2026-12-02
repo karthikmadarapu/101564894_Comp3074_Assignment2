@@ -1,7 +1,6 @@
 // ------------------------------------------------------------
 // App.js  (entry point)
 // Sets up navigation: a Drawer with two screens, Main and About.
-// INTERVIEW TIP: "add a screen / rename a menu item" -> edit THIS file.
 // ------------------------------------------------------------
 import 'react-native-gesture-handler'; // keep this as the first import
 import React from 'react';
